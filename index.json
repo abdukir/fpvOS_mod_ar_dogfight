@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "dogfight",
+  "kind": "ar-game",
+  "name": "DOGFIGHT",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "commit": "c44a49ed981d727ac1a49b81e7f15d3107763b5f",
+      "zip": "v0.1.0/fpvos-mod.zip",
+      "sha256": "5a1cef20933a1c3cb02cbf3a3ae26234a4c6f0a7657193e5c9cb432cfa7d8efd",
+      "size": 548161,
+      "api": "2.0",
+      "engine": "luau",
+      "devices": [
+        "soc:rk3568"
+      ],
+      "socs": [
+        "rk3568"
+      ],
+      "date": "2027-01-01"
+    }
+  ]
+}
